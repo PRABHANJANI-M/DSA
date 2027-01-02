@@ -1,16 +1,10 @@
-
 class Solution {
     public int clumsy(int n) {
-
         Stack<Integer> stack = new Stack<>();
-
         stack.push(n);
-
         int num = n - 1;
         int op = 0;
-
         while(num > 0) {
-
             if(op % 4 == 0) {
                 int first = stack.pop();
                 stack.push(first * num);
